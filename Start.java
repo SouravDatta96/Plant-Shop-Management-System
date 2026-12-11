@@ -1,7 +1,7 @@
 import java.lang.*;
 import Frame.*;
 
-public class Start 
+public class Start // djasldaafa
 {
 	public static void main(String[] args)
 	{
